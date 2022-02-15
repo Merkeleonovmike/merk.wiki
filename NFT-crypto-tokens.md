@@ -1,0 +1,1 @@
+NFT - a non-fungible token - has become very popular recently. Unlike cryptocurrencies and tokens, NFTs are unique. They cannot be exchanged one for another. Due to its features, NFT has met many usage opportunities. Follow the article to learn about [NFT crypto tokens](https://www.merkeleon.com/blog/nft-crypto-token-in-blockchain-marketplace-and-auctions/).
